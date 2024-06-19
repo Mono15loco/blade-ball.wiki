@@ -1,0 +1,1 @@
+have fun withe auto clicker and and cool abilities
